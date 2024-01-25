@@ -17,7 +17,8 @@ Kun luokan tai ylipäänsä  C#-ohjelmaan määritellään ominaisuuksia ne ovat
 
 | Englanti | Suomi | Käyttötarkoitus |
 | --- | --- | --- |
-int | kokonaisluku | numerot ilman desimaalia, esim. 5
+int | kokonaisluku 32-bit | numerot ilman desimaalia, esim. 5
+long | kokonaisluku 64-bit |
 char | kirjain | yksittäinen merkki, esim. "k", huomaa kirjoitusasun lainamerkit
 string | merkkijono |useammasta kirjaimesta koostuva teksti, esim. "abc" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim. ´Abc "ABC" Cba´ "Abc´s favorite language is Python"
 bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi)
