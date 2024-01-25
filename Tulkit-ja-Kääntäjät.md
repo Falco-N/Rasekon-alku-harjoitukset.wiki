@@ -1,0 +1,9 @@
+# Tulkit ja kääntäjät
+![image](https://github.com/Falco-N/Rasekon-alku-harjoitukset/assets/156064454/a0c36238-af0d-4695-9b30-a95eba6c06f0)
+
+Ohjelmointikielet voidaan karkeasti jakaa kahteen pääryhmään:tulkkeja käyttäviin ja käännettäviin ohjelmointikieliin. Python ja JavaScript ovat tyyppiesimerkkejä tulkkia käyttävistä ohjelmointikielistä. Ohjelman ajamiseen Tarvitaan käyttöjärjestelmään asennettava tulkki (interpreter), joka muuttaa ohjelmakoodia rivi-riviltä konekieliseen muotoon. 
+Esim. Pythonia varten tarvitaan erillinen Python-tulkki, jotta ohjelma toimii käyttäjän koneessa. JavaScript-tulkki taas tulee tietokoneen selaimeen mukana. Peruskäyttäjän kannalta ongelmaksi saattaa muodostua tulkin asennus. Esimerkiksi Python-kielessä on useita er versioita, jotka eivät ole aina keskenään 100% yhteensopivia.
+
+Ongelman ratkaisemiseksi on kehitetty useita ohjelmointikieliä, joissa kääntäjä (compiler) muuttaa koko ohjelman suoraan konekieleksi, jolloin käyttäjän pitää asentaa pelkästään sovellus. Kun sovellukselle rakennetaan vielä oma asennusohjelma, tavallisen käyttäjän on helppoo asentaa sovellus omalle konelleen. Windows- ja Mac- alustoille tehdään yleensä graafinen asennusohjelma. Linux- alustalla taas suositaan perinteistä komentoriviltä suoritettavaa asennusta. Huonona puolena on se, että ohjelmat pitää kääntää eri käyttöjärjestelmille ja prosessityyppeille.
+
+2000-luvun alussa yleistyi ajatus alustariippumattomuudesta. Ratkaisuksi kehitettiin virtuaalikoneet, kuten VMWare, VirtualBox tai HyperV. Niiden ongelmana on taas se , että virtuaalikoneessa (guest, Virtual Machine, VM) on aina koko käyttöjärjestelmä, joka tuhlaa isäntäkoneen (Host) resursseja. Nykyaikaisin ratkaisu on ns. konteinerisaatio, jossa sovellus (application-9ja kaikki sen riippuvuudet (dependencies), kuten tulkit pakataan yhdessä käyttöjärjestelmän ytimen kanssa kontiksi (container). Tärkemmät konttialustat ovat Docker ja Kuberenetes.
