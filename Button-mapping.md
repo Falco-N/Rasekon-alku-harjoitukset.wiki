@@ -1,3 +1,5 @@
+# Buttons
+
 | Funcction | Location | Look |
 |---|---|---|
 Thick text | Shift * | 2* --- 2*
@@ -8,3 +10,13 @@ Code highlight | left of backspace plus space make on upper dot | one upper dot 
 Smileys | double vertical dot | : some word : makes a smiley ex. :bulb: is just doubles with word bulb in between
 Side highlight | less than arrow | >shifts and highlights all text after it.
 Dots | star plus space | *if you do not put space it stays as just star
+
+## Extras
+
+| Funcction | Location | Look |
+|---|---|---|
+Inline comment | num seven uptop stick | comment starts with "//"
+Block comment | stick and star | start with "/**/"
+XML comment | sticks | start with "///"
+
+
