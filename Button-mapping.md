@@ -18,5 +18,6 @@ Dots | star plus space | *if you do not put space it stays as just star
 Inline comment | num seven uptop stick | comment starts with "//"
 Block comment | stick and star | start with "/**/"
 XML comment | sticks | start with "///"
+Cerialization | dunno yet | saving the questionaire/app data
 
 
