@@ -20,4 +20,6 @@ Block comment | stick and star | start with "/**/"
 XML comment | sticks | start with "///"
 Cerialization | dunno yet | saving the questionaire/app data
 
+Line break in readme.md < br / > without spaces.
+
 
